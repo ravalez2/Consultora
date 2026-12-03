@@ -1,0 +1,30 @@
+import { site } from "@/lib/site";
+import { faqs, servicios } from "@/lib/servicios";
+
+// /llms.txt: resumen en texto plano del sitio para modelos de lenguaje.
+export function GET() {
+  const body = [
+    `# ${site.name}`,
+    "",
+    `> ${site.description}`,
+    "",
+    `Ubicación: ${site.city}, ${site.country}. Contacto: ${site.email}`,
+    "",
+    "## Servicios",
+    "",
+    ...servicios.map((s) => `- [${s.nombre}](${site.url}/servicios/${s.slug}): ${s.resumen}`),
+    "",
+    "## Preguntas frecuentes",
+    "",
+    ...faqs.flatMap((f) => [`### ${f.q}`, "", f.a, ""]),
+    "## Páginas",
+    "",
+    `- [Nosotros](${site.url}/nosotros)`,
+    `- [Contacto](${site.url}/contacto)`,
+    "",
+  ].join("\n");
+
+  return new Response(body, {
+    headers: { "Content-Type": "text/plain; charset=utf-8" },
+  });
+}
