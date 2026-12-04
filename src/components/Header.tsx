@@ -32,10 +32,10 @@ export function Header() {
             </Link>
           ))}
           <Link
-            href="/contacto"
+            href="/contacto/#formulario"
             className="rounded-md bg-tinta px-4 py-2 font-medium text-papel transition-colors hover:bg-cobalto"
           >
-            Agendar diagnóstico
+            Conversemos
           </Link>
         </nav>
       </div>

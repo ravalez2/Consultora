@@ -79,6 +79,16 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
           <div>
             <h2 className="text-2xl font-semibold tracking-tight">En qué consiste</h2>
             <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{s.descripcion}</p>
+            {s.bloque && (
+              <>
+                <h2 className="mt-12 text-2xl font-semibold tracking-tight">{s.bloque.titulo}</h2>
+                <ul className="mt-4 max-w-[62ch] list-disc space-y-2 pl-5 text-lg leading-relaxed marker:text-gris">
+                  {s.bloque.items.map((i) => (
+                    <li key={i}>{i}</li>
+                  ))}
+                </ul>
+              </>
+            )}
             <h2 className="mt-12 text-2xl font-semibold tracking-tight">Para quién es</h2>
             <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{s.paraQuien}</p>
           </div>
@@ -99,10 +109,10 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
               ))}
             </ul>
             <Link
-              href="/contacto"
+              href="/contacto/#formulario"
               className="mt-8 block rounded-md bg-cobalto px-5 py-3 text-center font-semibold text-blanco transition-colors hover:bg-cobalto-oscuro"
             >
-              Cotizar {s.nombre.toLowerCase()}
+              Conversemos
             </Link>
           </aside>
         </div>

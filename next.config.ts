@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
       { source: "/category/:path*", destination: "/blog/", statusCode: 301 },
       { source: "/author/:path*", destination: "/nosotros/", statusCode: 301 },
       { source: "/feed", destination: "/blog/", statusCode: 301 },
+      { source: "/servicios/produccion-de-contenido-citable", destination: "/servicios/produccion-de-contenidos-geo/", statusCode: 301 },
       { source: "/wp-content/uploads/:year/:month/:file", destination: "/blog/img/:file", statusCode: 301 },
     ];
   },

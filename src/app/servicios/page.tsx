@@ -5,7 +5,7 @@ import { Cierre } from "@/components/Cierre";
 export const metadata: Metadata = {
   title: "Servicios de SEO, GEO y AEO",
   description:
-    "Diagnóstico, auditoría SEO/GEO, plan de optimización, esquemas de contenido citable y producción de contenidos citables por IA.",
+    "Diagnóstico, auditoría SEO/GEO, plan de optimización, esquemas de contenido citable y producción de videos, podcasts, notas y contenido para redes optimizados para GEO.",
   alternates: { canonical: "/servicios/" },
 };
 
@@ -17,8 +17,8 @@ export default function ServiciosPage() {
           Servicios
         </h1>
         <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-gris">
-          Cada etapa entrega algo concreto y usable por tu equipo. Lo habitual es partir por el
-          diagnóstico, pero puedes entrar en cualquier punto de la línea.
+          Cada etapa entrega algo concreto y usable por tu equipo. Puedes contratar la línea
+          completa o partir por la etapa que necesites.
         </p>
         <div className="mt-12">
           <LineaProduccion />

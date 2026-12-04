@@ -38,14 +38,15 @@ export default function Home() {
           </h1>
           <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-gris">
             Somos una consultora de posicionamiento en buscadores. Trabajamos SEO, GEO y AEO para
-            que tu marca aparezca en Google y en las respuestas de los motores de IA.
+            que tu marca aparezca en Google y en las respuestas de los motores de IA. Además,
+            producimos los videos, podcasts, notas y posts que la IA usa como fuente.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Link
-              href="/contacto"
+              href="/contacto/#formulario"
               className="rounded-md bg-cobalto px-6 py-3.5 font-semibold text-blanco transition-colors hover:bg-cobalto-oscuro"
             >
-              Agendar diagnóstico
+              Conversemos
             </Link>
             <Link
               href="/servicios"

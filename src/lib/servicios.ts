@@ -6,6 +6,8 @@ export type Servicio = {
   entregables: string[];
   paraQuien: string;
   pregunta: { q: string; a: string };
+  // Bloque opcional que se muestra bajo la descripción en la página del servicio.
+  bloque?: { titulo: string; items: string[] };
 };
 
 // El orden importa: es la línea de producción, de la primera reunión al contenido publicado.
@@ -87,22 +89,34 @@ export const servicios: Servicio[] = [
     },
   },
   {
-    slug: "produccion-de-contenido-citable",
-    nombre: "Producción de contenido citable",
+    slug: "produccion-de-contenidos-geo",
+    nombre: "Producción de contenidos GEO",
     resumen:
-      "Escribimos y publicamos los contenidos del esquema, revisados por especialistas y listos para ser citados.",
+      "Creamos videos, podcasts, notas y contenido para redes pensados para que la IA los encuentre y los cite.",
     descripcion:
-      "Producimos artículos, guías, preguntas frecuentes y páginas de servicio siguiendo el esquema definido. Cada pieza sale con su estructura, sus datos estructurados y una revisión experta del tema.",
+      "Producimos contenidos con un solo objetivo: posicionar tu marca en buscadores y en las respuestas de la IA. Son independientes de los contenidos de awareness de tu marca. Escribimos los guiones, grabamos, editamos y publicamos en los formatos y canales donde los motores de IA buscan sus fuentes. Trabajamos como una productora: con edición periodística y producción audiovisual propia.",
     entregables: [
-      "Contenidos redactados según el esquema",
-      "Optimización on-page y schema por pieza",
-      "Revisión experta y de estilo de marca",
-      "Seguimiento de posiciones y citas en IA",
+      "Guiones optimizados para GEO",
+      "Videos optimizados para GEO",
+      "Notas y artículos optimizados para GEO",
+      "Podcast 100% optimizado para GEO",
+      "Contenido para redes sociales enfocado en posicionamiento",
+      "Seguimiento de citas en respuestas de IA",
     ],
-    paraQuien: "Empresas sin un equipo editorial propio o que necesitan escalar la producción.",
+    bloque: {
+      titulo: "Cómo producimos",
+      items: [
+        "Edición periodística de cada pieza",
+        "Producción audiovisual de principio a fin",
+        "Equipo propio de cámaras, micrófonos e iluminación",
+        "Grabación, edición y publicación",
+      ],
+    },
+    paraQuien:
+      "Marcas que necesitan aparecer en las respuestas de la IA y no tienen un equipo de producción dedicado al posicionamiento.",
     pregunta: {
-      q: "¿Se puede contratar solo la producción?",
-      a: "Sí, si ya tienes un esquema de contenidos. Si no lo tienes, partimos por definirlo para que lo que escribamos rinda.",
+      q: "¿En qué se diferencian de los contenidos de marca?",
+      a: "Los contenidos de awareness buscan alcance y recordación. Los nuestros se diseñan para posicionar: responden preguntas concretas, tienen una estructura que la IA puede citar y se publican donde los motores de IA buscan sus fuentes.",
     },
   },
 ];
@@ -123,6 +137,10 @@ export const faqs = [
   {
     q: "¿El SEO sigue sirviendo?",
     a: "Sí. Los motores de IA se apoyan en lo que encuentran en la web, y gran parte de lo que citan viene de páginas que ya posicionan bien. GEO y AEO se construyen sobre un buen SEO.",
+  },
+  {
+    q: "¿Producen videos y podcasts?",
+    a: "Sí. Además de la consultoría, producimos guiones, videos, podcasts, notas y contenido para redes optimizados para GEO, con edición periodística y equipo audiovisual propio.",
   },
   {
     q: "¿Con qué tipo de empresas trabajan?",
