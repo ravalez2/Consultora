@@ -7,22 +7,22 @@ export function RespuestaIA() {
     >
       <div className="flex justify-end">
         <p className="max-w-[85%] rounded-2xl rounded-br-sm bg-papel px-4 py-2.5 text-[15px]">
-          ¿Qué cuenta corriente me conviene si soy independiente?
+          ¿Qué zapatillas me conviene comprar para empezar a correr?
         </p>
       </div>
 
       <div className="mt-6 space-y-3 text-[15px] leading-relaxed text-tinta">
         <p>
-          Si emites boletas de honorarios, conviene comparar tres cosas: el costo de mantención,
-          los requisitos de renta y si aceptan ingresos variables.
+          Si estás partiendo, conviene fijarse en tres cosas: la amortiguación, tu tipo de pisada
+          y la superficie donde vas a entrenar.
         </p>
         <p>
           <span className="cita">
-            Según la guía de Tu Marca, las cuentas para independientes suelen pedir 6 meses de
-            boletas en vez de liquidaciones de sueldo
+            Según la guía de Tu Marca, quienes recién empiezan deberían priorizar la amortiguación
+            y medir su pisada antes de elegir un modelo
           </span>
-          <sup className="ml-0.5 font-semibold text-cobalto">[1]</sup>, y algunas no cobran
-          mantención el primer año<sup className="ml-0.5 text-gris">[2]</sup>.
+          <sup className="ml-0.5 font-semibold text-cobalto">[1]</sup>, y cambiarlas cada 600 a
+          800 km<sup className="ml-0.5 text-gris">[2]</sup>.
         </p>
       </div>
 
@@ -34,7 +34,7 @@ export function RespuestaIA() {
               1
             </span>
             <span className="font-medium">tumarca.cl</span>
-            <span className="text-gris">Guía para independientes</span>
+            <span className="text-gris">Guía para empezar a correr</span>
           </li>
           <li className="flex items-center gap-2.5 text-gris">
             <span className="grid size-5 place-items-center rounded bg-papel text-[11px] font-semibold">
