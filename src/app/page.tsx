@@ -1,9 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { RespuestaIA } from "@/components/RespuestaIA";
 import { LineaProduccion } from "@/components/LineaProduccion";
 import { Faq } from "@/components/Faq";
 import { Cierre } from "@/components/Cierre";
 import { faqs } from "@/lib/servicios";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const disciplinas = [
   {

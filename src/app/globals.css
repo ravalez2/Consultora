@@ -59,3 +59,26 @@ body {
     animation: none;
   }
 }
+
+/* Cuerpo de los artículos del blog (HTML migrado desde WordPress) */
+.articulo {
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+.articulo > * + * { margin-top: 1.15em; }
+.articulo h2 { margin-top: 2.2em; font-size: 1.7rem; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; }
+.articulo h3 { margin-top: 2em; font-size: 1.35rem; line-height: 1.25; font-weight: 600; letter-spacing: -0.015em; }
+.articulo h4 { margin-top: 1.8em; font-size: 1.1rem; font-weight: 600; }
+.articulo a { color: var(--color-cobalto); text-decoration: underline; text-underline-offset: 3px; }
+.articulo ul { list-style: disc; padding-left: 1.4em; }
+.articulo ol { list-style: decimal; padding-left: 1.4em; }
+.articulo li + li { margin-top: 0.45em; }
+.articulo li::marker { color: var(--color-gris); }
+.articulo blockquote { border-left: 3px solid var(--color-cobalto); padding: 0.2em 0 0.2em 1.2em; color: var(--color-tinta); }
+.articulo blockquote > * + * { margin-top: 0.8em; }
+.articulo img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--color-linea); }
+.articulo figure { margin-top: 2em; margin-bottom: 2em; overflow-x: auto; }
+.articulo table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.5; }
+.articulo th, .articulo td { border-bottom: 1px solid var(--color-linea); padding: 0.7em 0.8em; text-align: left; vertical-align: top; }
+.articulo th { font-weight: 600; }
+.articulo code { font-size: 0.9em; background: var(--color-blanco); border: 1px solid var(--color-linea); padding: 0.1em 0.35em; border-radius: 4px; }

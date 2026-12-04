@@ -1,6 +1,6 @@
-# Fábrica GEO
+# Póngale SEO
 
-Sitio de Fábrica GEO, consultora de SEO, GEO y AEO. Hecho con Next.js 16 (App Router) y Tailwind CSS 4.
+Sitio de Póngale SEO, consultora de SEO, GEO y AEO. Hecho con Next.js 16 (App Router) y Tailwind CSS 4.
 
 ## Dónde editar
 

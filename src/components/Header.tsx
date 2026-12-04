@@ -22,7 +22,7 @@ export function Header() {
           <Logo />
         </Link>
         <nav aria-label="Principal" className="flex items-center gap-5 text-[15px] sm:gap-8">
-          {nav.slice(0, 2).map((item) => (
+          {nav.filter((item) => item.href !== "/contacto").map((item) => (
             <Link
               key={item.href}
               href={item.href}

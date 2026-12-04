@@ -4,8 +4,8 @@ import { Cierre } from "@/components/Cierre";
 export const metadata: Metadata = {
   title: "Nosotros",
   description:
-    "Fábrica GEO une experiencia en SEO, growth y contenidos en grandes marcas con investigación aplicada en visibilidad en motores de IA.",
-  alternates: { canonical: "/nosotros" },
+    "Póngale SEO une experiencia en SEO, growth y contenidos en grandes marcas con investigación aplicada en visibilidad en motores de IA.",
+  alternates: { canonical: "/nosotros/" },
 };
 
 // Edita estos textos con la información real del equipo.
@@ -29,10 +29,10 @@ export default function NosotrosPage() {
     <>
       <section className="mx-auto max-w-6xl px-5 pb-20 pt-14 sm:px-8 md:pt-20">
         <h1 className="max-w-3xl text-4xl font-semibold leading-[1.08] tracking-[-0.025em] sm:text-5xl">
-          Una fábrica de contenido que la IA puede citar
+          SEO para buscadores y para la IA
         </h1>
         <p className="mt-6 max-w-[60ch] text-lg leading-relaxed text-gris">
-          Fábrica GEO nace de una pregunta que hoy se hacen muchas marcas: si los clientes ya no
+          Póngale SEO nace de una pregunta que hoy se hacen muchas marcas: si los clientes ya no
           solo buscan en Google, sino que le preguntan a una IA, ¿cómo te aseguras de que tu marca
           esté en esa respuesta?
         </p>

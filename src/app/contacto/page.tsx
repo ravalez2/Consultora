@@ -4,8 +4,8 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contacto",
-  description: "Agenda un diagnóstico de SEO y visibilidad en motores de IA con Fábrica GEO.",
-  alternates: { canonical: "/contacto" },
+  description: "Agenda un diagnóstico de SEO y visibilidad en motores de IA con Póngale SEO.",
+  alternates: { canonical: "/contacto/" },
 };
 
 const pasos = [

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Servicios de SEO, GEO y AEO",
   description:
     "Diagnóstico, auditoría SEO/GEO, plan de optimización, esquemas de contenido citable y producción de contenidos citables por IA.",
-  alternates: { canonical: "/servicios" },
+  alternates: { canonical: "/servicios/" },
 };
 
 export default function ServiciosPage() {

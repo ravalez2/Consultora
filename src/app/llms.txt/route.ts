@@ -1,5 +1,6 @@
 import { site } from "@/lib/site";
 import { faqs, servicios } from "@/lib/servicios";
+import { getPosts } from "@/lib/blog";
 
 // /llms.txt: resumen en texto plano del sitio para modelos de lenguaje.
 export function GET() {
@@ -12,15 +13,19 @@ export function GET() {
     "",
     "## Servicios",
     "",
-    ...servicios.map((s) => `- [${s.nombre}](${site.url}/servicios/${s.slug}): ${s.resumen}`),
+    ...servicios.map((s) => `- [${s.nombre}](${site.url}/servicios/${s.slug}/): ${s.resumen}`),
+    "",
+    "## Artículos",
+    "",
+    ...getPosts().map((p) => `- [${p.title}](${site.url}/${p.slug}/): ${p.description}`),
     "",
     "## Preguntas frecuentes",
     "",
     ...faqs.flatMap((f) => [`### ${f.q}`, "", f.a, ""]),
     "## Páginas",
     "",
-    `- [Nosotros](${site.url}/nosotros)`,
-    `- [Contacto](${site.url}/contacto)`,
+    `- [Nosotros](${site.url}/nosotros/)`,
+    `- [Contacto](${site.url}/contacto/)`,
     "",
   ].join("\n");
 
