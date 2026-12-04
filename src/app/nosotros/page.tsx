@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Cierre } from "@/components/Cierre";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
@@ -36,6 +37,7 @@ export default function NosotrosPage() {
           "@id": `${site.url}/nosotros/#rafael`,
           name: "Rafael Vásquez González",
           jobTitle: "Consultor SEO y GEO",
+          image: `${site.url}/img/rafael-vasquez-gonzalez.jpg`,
           url: `${site.url}/nosotros/`,
           worksFor: { "@id": `${site.url}/#organizacion` },
           alumniOf: "Pontificia Universidad Católica de Chile",
@@ -54,6 +56,14 @@ export default function NosotrosPage() {
 
         <div className="mt-16 grid gap-12 border-t border-linea pt-12 md:grid-cols-[1fr_1.6fr]">
           <div>
+            <Image
+              src="/img/rafael-vasquez-gonzalez.jpg"
+              alt="Rafael Vásquez González, fundador de Póngale SEO"
+              width={900}
+              height={900}
+              sizes="(min-width: 768px) 320px, 100vw"
+              className="mb-6 aspect-square w-full max-w-xs rounded-xl border border-linea object-cover"
+            />
             <h2 className="text-2xl font-semibold tracking-tight">Rafael Vásquez González</h2>
             <p className="mt-1 text-gris">Fundador</p>
           </div>
