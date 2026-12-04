@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Cierre } from "@/components/Cierre";
+import { JsonLd } from "@/components/JsonLd";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Nosotros",
@@ -27,6 +29,19 @@ const principios = [
 export default function NosotrosPage() {
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "@id": `${site.url}/nosotros/#rafael`,
+          name: "Rafael Vásquez González",
+          jobTitle: "Consultor SEO y GEO",
+          url: `${site.url}/nosotros/`,
+          worksFor: { "@id": `${site.url}/#organizacion` },
+          alumniOf: "Pontificia Universidad Católica de Chile",
+          knowsAbout: ["SEO", "GEO", "AEO", "Growth marketing"],
+        }}
+      />
       <section className="mx-auto max-w-6xl px-5 pb-20 pt-14 sm:px-8 md:pt-20">
         <h1 className="max-w-3xl text-4xl font-semibold leading-[1.08] tracking-[-0.025em] sm:text-5xl">
           SEO para buscadores y para la IA
@@ -39,18 +54,23 @@ export default function NosotrosPage() {
 
         <div className="mt-16 grid gap-12 border-t border-linea pt-12 md:grid-cols-[1fr_1.6fr]">
           <div>
-            <h2 className="text-2xl font-semibold tracking-tight">Rafael Vásquez</h2>
+            <h2 className="text-2xl font-semibold tracking-tight">Rafael Vásquez González</h2>
             <p className="mt-1 text-gris">Fundador</p>
           </div>
           <div className="max-w-[62ch] space-y-4 text-lg leading-relaxed">
             <p>
-              Más de 15 años en marketing digital, SEO y growth, liderando equipos de medios,
-              growth y SEO en banca: Santander, BCI, BICE y Scotiabank.
+              Rafael Vásquez González es consultor en SEO y GEO en Chile, con más de 15 años en
+              marketing digital, SEO y growth, liderando equipos de medios, growth y SEO en la
+              banca: Santander, BCI, BICE y Scotiabank.
             </p>
             <p>
-              Docente del Diplomado de Marketing Digital de la FEN de la Universidad de Chile y
-              speaker en SEO Day y CRIC Chile. Magíster en Gestión de la Información (PUC), con
-              certificaciones de Moz Academy y Reforge.
+              Es docente del módulo de SEO del Diplomado de Marketing Digital de la FEN,
+              Universidad de Chile. Ha sido speaker en SEO Day, SEO Night, CRIC Chile y el Summit
+              Duoc 2026.
+            </p>
+            <p>
+              Es magíster en Procesamiento y Gestión de la Información de la PUC, con
+              certificaciones en SEO de Moz Academy y Reforge.
             </p>
           </div>
         </div>
