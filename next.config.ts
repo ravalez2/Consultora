@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
     ];
   },
   partialPrefetching: true,
+  // El servidor de build de Hostinger bloquea conexiones locales: los loaders corren en hilos.
+  experimental: { turbopackPluginRuntimeStrategy: "workerThreads" },
   turbopack: {
     rules: {
       "*.css": {
