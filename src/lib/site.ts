@@ -6,7 +6,8 @@ export const site = {
     "Póngale SEO es una consultora chilena de posicionamiento en buscadores. Hacemos SEO, GEO y AEO: diagnóstico, auditorías, planes de optimización y contenidos que los motores de IA pueden citar.",
   // Cambia NEXT_PUBLIC_SITE_URL en Hostinger cuando tengas el dominio definitivo.
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://pongaleseo.cl").replace(/\/$/, ""),
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "contacto@pongaleseo.cl",
+  // Casilla que recibe los mensajes del formulario. No se muestra en el sitio.
+  contactTo: process.env.CONTACT_TO ?? "hola@rafaelvasquez.info",
   city: "Santiago",
   country: "Chile",
   locale: "es_CL",

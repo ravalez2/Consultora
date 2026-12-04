@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Formulario } from "./Formulario";
-import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contacto",
@@ -35,13 +34,6 @@ export default function ContactoPage() {
             </li>
           ))}
         </ol>
-        <p className="mt-10 text-[15px] text-gris">
-          ¿Prefieres el email? Escríbenos a{" "}
-          <a href={`mailto:${site.email}`} className="font-medium text-tinta underline underline-offset-4">
-            {site.email}
-          </a>
-          .
-        </p>
       </div>
       <Formulario />
     </section>

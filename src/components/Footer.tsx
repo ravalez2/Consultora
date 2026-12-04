@@ -36,11 +36,6 @@ export function Footer() {
                 </Link>
               </li>
             ))}
-            <li>
-              <a href={`mailto:${site.email}`} className="hover:text-tinta">
-                {site.email}
-              </a>
-            </li>
           </ul>
         </div>
       </div>

@@ -38,12 +38,12 @@ export async function enviarContacto(
     return { ok: false, mensaje: "Revisa los campos marcados.", errores, valores };
   }
 
-  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, CONTACT_TO } = process.env;
+  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS } = process.env;
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS) {
     console.error("Formulario de contacto: faltan variables SMTP_HOST, SMTP_USER o SMTP_PASS.");
     return {
       ok: false,
-      mensaje: `El formulario aún no está conectado al correo. Escríbenos directo a ${site.email}.`,
+      mensaje: "No pudimos enviar el mensaje en este momento. Inténtalo de nuevo en unos minutos.",
       valores,
     };
   }
@@ -59,7 +59,7 @@ export async function enviarContacto(
   try {
     await transporte.sendMail({
       from: `"${site.name} web" <${SMTP_USER}>`,
-      to: CONTACT_TO ?? site.email,
+      to: site.contactTo,
       replyTo: `"${nombre}" <${email}>`,
       subject: `Nuevo contacto web: ${nombre}${empresa ? ` (${empresa})` : ""}`,
       text: [
@@ -76,7 +76,7 @@ export async function enviarContacto(
     console.error("Formulario de contacto: error al enviar", e);
     return {
       ok: false,
-      mensaje: `No pudimos enviar el mensaje. Inténtalo de nuevo o escríbenos a ${site.email}.`,
+      mensaje: "No pudimos enviar el mensaje. Revisa tu conexión e inténtalo de nuevo.",
       valores,
     };
   }

@@ -39,7 +39,13 @@ const organizacion = {
   "@id": `${site.url}/#organizacion`,
   name: site.name,
   url: site.url,
-  email: site.email,
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "customer service",
+    url: `${site.url}/contacto/`,
+    areaServed: "CL",
+    availableLanguage: "es",
+  },
   description: site.description,
   areaServed: { "@type": "Country", name: "Chile" },
   address: {

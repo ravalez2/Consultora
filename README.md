@@ -26,5 +26,5 @@ npm run dev
 
 1. hPanel → **Sitios web** → **Agregar sitio web** → **Node.js web app** → **GitHub**, y elige el repo `consultora`, rama `main`.
 2. Configuración de build: framework **Next.js**, Node **22**, build `npm run build`, start `npm start`.
-3. En **Variables de entorno**, carga las de `.env.example` (dominio y SMTP del correo de Hostinger).
+3. En **Variables de entorno**, carga las de `.env.example` (dominio y SMTP para el formulario).
 4. Cada push a `main` vuelve a desplegar el sitio.

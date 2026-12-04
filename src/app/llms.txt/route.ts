@@ -9,7 +9,7 @@ export function GET() {
     "",
     `> ${site.description}`,
     "",
-    `Ubicación: ${site.city}, ${site.country}. Contacto: ${site.email}`,
+    `Ubicación: ${site.city}, ${site.country}. Contacto: ${site.url}/contacto/`,
     "",
     "## Servicios",
     "",
