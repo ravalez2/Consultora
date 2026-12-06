@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import { site } from "@/lib/site";
+import { canales, site } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
@@ -53,6 +53,7 @@ const organizacion = {
     addressLocality: site.city,
     addressCountry: "CL",
   },
+  sameAs: canales.map((c) => c.url),
   knowsAbout: [
     "SEO",
     "Generative Engine Optimization (GEO)",

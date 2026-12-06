@@ -1,4 +1,4 @@
-import { site } from "@/lib/site";
+import { canales, site } from "@/lib/site";
 import { faqs, servicios } from "@/lib/servicios";
 import { getPosts } from "@/lib/blog";
 
@@ -22,6 +22,10 @@ export function GET() {
     "## Preguntas frecuentes",
     "",
     ...faqs.flatMap((f) => [`### ${f.q}`, "", f.a, ""]),
+    "## Canales de contenido",
+    "",
+    ...canales.map((c) => `- [${c.nombre} (${c.usuario})](${c.url}): ${c.texto}`),
+    "",
     "## Páginas",
     "",
     `- [Nosotros](${site.url}/nosotros/)`,

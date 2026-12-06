@@ -13,6 +13,38 @@ export const site = {
   locale: "es_CL",
 };
 
+// Canales donde Rafael publica contenido. También se usan en schema (sameAs).
+export const canales = [
+  {
+    nombre: "Podcast Póngale SEO",
+    plataforma: "Spotify",
+    usuario: "Póngale SEO",
+    url: "https://open.spotify.com/show/5gh5By5T3Pu5fdw2TBLHXl",
+    texto: "Episodios para escuchar sobre SEO, GEO y cómo cambian las búsquedas con la IA.",
+  },
+  {
+    nombre: "YouTube",
+    plataforma: "YouTube",
+    usuario: "@pongaleseo",
+    url: "https://www.youtube.com/@pongaleseo",
+    texto: "Videos con explicaciones paso a paso y casos prácticos.",
+  },
+  {
+    nombre: "Instagram",
+    plataforma: "Instagram",
+    usuario: "@pongale_seo",
+    url: "https://www.instagram.com/pongale_seo/",
+    texto: "Consejos breves y carruseles para aplicar de inmediato.",
+  },
+  {
+    nombre: "TikTok",
+    plataforma: "TikTok",
+    usuario: "@pongale.seo",
+    url: "https://www.tiktok.com/@pongale.seo",
+    texto: "Tips de SEO y GEO en menos de un minuto.",
+  },
+];
+
 export const nav = [
   { href: "/servicios", label: "Servicios" },
   { href: "/blog", label: "Blog" },

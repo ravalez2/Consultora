@@ -5,6 +5,7 @@ import { LineaProduccion } from "@/components/LineaProduccion";
 import { Faq } from "@/components/Faq";
 import { Cierre } from "@/components/Cierre";
 import { YAhoraQue } from "@/components/YAhoraQue";
+import { Canales } from "@/components/Canales";
 import { faqs } from "@/lib/servicios";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -91,6 +92,7 @@ export default function Home() {
       </section>
 
       <Faq items={faqs} />
+      <Canales />
       <Cierre />
     </>
   );

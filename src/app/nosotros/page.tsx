@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Cierre } from "@/components/Cierre";
+import { Canales } from "@/components/Canales";
 import { JsonLd } from "@/components/JsonLd";
-import { site } from "@/lib/site";
+import { canales, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Nosotros",
@@ -42,6 +43,7 @@ export default function NosotrosPage() {
           worksFor: { "@id": `${site.url}/#organizacion` },
           alumniOf: "Pontificia Universidad Católica de Chile",
           knowsAbout: ["SEO", "GEO", "AEO", "Growth marketing"],
+          sameAs: canales.map((c) => c.url),
         }}
       />
       <section className="mx-auto max-w-6xl px-5 pb-20 pt-14 sm:px-8 md:pt-20">
@@ -97,6 +99,7 @@ export default function NosotrosPage() {
           </div>
         </div>
       </section>
+      <Canales />
       <Cierre />
     </>
   );

@@ -1,0 +1,61 @@
+import Link from "next/link";
+import { canales } from "@/lib/site";
+
+// Canales de contenido: el texto explica para qué existen, no solo dónde están.
+export function Canales() {
+  return (
+    <section aria-labelledby="canales" className="border-y border-linea bg-blanco">
+      <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 md:grid-cols-[1fr_1.5fr]">
+        <div>
+          <h2 id="canales" className="text-3xl font-semibold tracking-tight sm:text-4xl">
+            Compartimos lo que aprendemos
+          </h2>
+          <p className="mt-4 max-w-[46ch] text-lg leading-relaxed text-gris">
+            Creamos contenido para compartir buenas prácticas de SEO y GEO y ayudar a más personas
+            y marcas a posicionarse en Google y en las respuestas de la IA. Contamos qué funciona,
+            qué cambió y cómo aplicarlo, en el formato que prefieras.
+          </p>
+        </div>
+        <ul className="divide-y divide-linea border-y border-linea">
+          {canales.map((c) => (
+            <li key={c.url}>
+              <a
+                href={c.url}
+                target="_blank"
+                rel="me noopener noreferrer"
+                className="group grid gap-1 py-5 sm:grid-cols-[11rem_1fr] sm:gap-6"
+              >
+                <span>
+                  <span className="block font-semibold group-hover:text-cobalto">{c.nombre}</span>
+                  <span className="block text-[15px] text-gris">
+                    {c.plataforma === "Spotify" ? "en Spotify" : c.usuario}
+                  </span>
+                </span>
+                <span className="leading-relaxed text-gris">
+                  {c.texto}{" "}
+                  <span className="whitespace-nowrap font-medium text-cobalto group-hover:underline">
+                    Ir a {c.plataforma}
+                  </span>
+                </span>
+              </a>
+            </li>
+          ))}
+          <li>
+            <Link href="/blog/" className="group grid gap-1 py-5 sm:grid-cols-[11rem_1fr] sm:gap-6">
+              <span>
+                <span className="block font-semibold group-hover:text-cobalto">Blog</span>
+                <span className="block text-[15px] text-gris">en este sitio</span>
+              </span>
+              <span className="leading-relaxed text-gris">
+                Artículos en profundidad sobre SEO, GEO y AEO.{" "}
+                <span className="whitespace-nowrap font-medium text-cobalto group-hover:underline">
+                  Leer el blog
+                </span>
+              </span>
+            </Link>
+          </li>
+        </ul>
+      </div>
+    </section>
+  );
+}

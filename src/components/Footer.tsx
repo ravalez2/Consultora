@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { nav, site } from "@/lib/site";
+import { canales, nav, site } from "@/lib/site";
 import { servicios } from "@/lib/servicios";
 import { Logo } from "./Header";
 
 export function Footer() {
   return (
     <footer className="mt-auto border-t border-linea">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-[1.4fr_1fr_1fr] sm:px-8">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-[1.4fr_1fr_1fr_1fr] sm:px-8">
         <div className="max-w-xs">
           <Logo />
           <p className="mt-4 text-[15px] leading-relaxed text-gris">{site.tagline}.</p>
@@ -34,6 +34,18 @@ export function Footer() {
                 <Link href={item.href} className="hover:text-tinta">
                   {item.label}
                 </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 className="text-sm font-semibold">Contenido</h2>
+          <ul className="mt-4 space-y-2.5 text-[15px] text-gris">
+            {canales.map((c) => (
+              <li key={c.url}>
+                <a href={c.url} target="_blank" rel="me noopener noreferrer" className="hover:text-tinta">
+                  {c.plataforma === "Spotify" ? "Podcast en Spotify" : `${c.plataforma} ${c.usuario}`}
+                </a>
               </li>
             ))}
           </ul>
