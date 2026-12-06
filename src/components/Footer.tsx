@@ -17,9 +17,14 @@ export function Footer() {
         <div>
           <h2 className="text-sm font-semibold">Servicios</h2>
           <ul className="mt-4 space-y-2.5 text-[15px] text-gris">
+            <li>
+              <Link href="/consultoria-en-seo/" className="hover:text-tinta">
+                Consultor SEO en Chile
+              </Link>
+            </li>
             {servicios.map((s) => (
               <li key={s.slug}>
-                <Link href={`/servicios/${s.slug}`} className="hover:text-tinta">
+                <Link href={`/servicios/${s.slug}/`} className="hover:text-tinta">
                   {s.nombre}
                 </Link>
               </li>

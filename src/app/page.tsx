@@ -38,12 +38,16 @@ export default function Home() {
           <h1 className="text-[2.3rem] font-semibold leading-[1.06] tracking-[-0.03em] sm:text-[3.4rem]">
             Consultora en SEO&nbsp;y&nbsp;GEO, que la IA te cite cuando los clientes pregunten.
           </h1>
-          <h2 className="mt-6 max-w-[46ch] text-lg font-normal leading-relaxed text-gris">
-            Consultora de Rafael Vásquez González, especializada en asesoría para posicionamiento en
-            buscadores. Trabajamos en SEO, GEO, AEO para que tu marca aparezca en Google y las
+          <p className="mt-6 max-w-[46ch] text-lg font-normal leading-relaxed text-gris">
+            Consultora de{" "}
+            <Link href="/consultoria-en-seo/" className="text-tinta underline decoration-linea underline-offset-4 hover:decoration-tinta">
+              Rafael Vásquez González
+            </Link>
+            , especializada en asesoría para posicionamiento en
+            buscadores. Trabajamos en SEO, GEO y AEO para que tu marca aparezca en Google y las
             respuestas de los motores de búsqueda con IA. Además, producimos contenido optimizado
             para que la IA lo cite.
-          </h2>
+          </p>
           <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Link
               href="/contacto/#formulario"

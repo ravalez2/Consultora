@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getServicio, servicios } from "@/lib/servicios";
-import { site } from "@/lib/site";
+import { persona, site } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
 import { Faq } from "@/components/Faq";
 import { Cierre } from "@/components/Cierre";
@@ -18,9 +18,10 @@ export async function generateMetadata({
   const s = getServicio(slug);
   if (!s) return {};
   return {
-    title: s.nombre,
+    title: s.seoTitle,
     description: s.resumen,
     alternates: { canonical: `/servicios/${s.slug}/` },
+    openGraph: { title: `${s.seoTitle} | ${site.name}`, description: s.resumen, url: `/servicios/${s.slug}/` },
   };
 }
 
@@ -41,16 +42,20 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
             {
               "@type": "Service",
               name: s.nombre,
+              serviceType: s.seoTitle,
               description: s.descripcion,
-              url: `${site.url}/servicios/${s.slug}`,
+              url: `${site.url}/servicios/${s.slug}/`,
               areaServed: { "@type": "Country", name: "Chile" },
+              availableLanguage: "es",
               provider: { "@id": `${site.url}/#organizacion` },
+              brand: { "@id": `${site.url}/#organizacion` },
+              ...(s.slug === "auditoria-seo-geo" || s.slug === "diagnostico" ? { serviceOutput: s.entregables.join("; ") } : {}),
             },
             {
               "@type": "BreadcrumbList",
               itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Inicio", item: site.url },
-                { "@type": "ListItem", position: 2, name: "Servicios", item: `${site.url}/servicios` },
+                { "@type": "ListItem", position: 1, name: "Inicio", item: `${site.url}/` },
+                { "@type": "ListItem", position: 2, name: "Servicios", item: `${site.url}/servicios/` },
                 { "@type": "ListItem", position: 3, name: s.nombre },
               ],
             },
@@ -91,6 +96,35 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
             )}
             <h2 className="mt-12 text-2xl font-semibold tracking-tight">Para quién es</h2>
             <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{s.paraQuien}</p>
+
+            <h2 className="mt-12 text-2xl font-semibold tracking-tight">Cómo lo hacemos</h2>
+            <ol className="mt-6 max-w-[62ch] space-y-6">
+              {s.pasos.map((paso, i) => (
+                <li key={paso.titulo} className="flex gap-4">
+                  <span className="grid size-8 shrink-0 place-items-center rounded-full border border-tinta text-sm font-semibold">
+                    {i + 1}
+                  </span>
+                  <div>
+                    <h3 className="text-lg font-semibold">{paso.titulo}</h3>
+                    <p className="mt-1 leading-relaxed text-gris">{paso.texto}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+
+            <h2 className="mt-12 text-2xl font-semibold tracking-tight">Nuestro criterio</h2>
+            <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{s.criterio}</p>
+
+            <h2 className="mt-12 text-2xl font-semibold tracking-tight">Quién lo hace</h2>
+            <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">
+              Lo lidera{" "}
+              <Link href="/nosotros/" className="font-medium text-cobalto underline underline-offset-4">
+                {persona.nombre}
+              </Link>
+              , consultor SEO y GEO con más de 15 años en marketing digital, SEO y growth en la
+              banca chilena, y docente del módulo de SEO del Diplomado de Marketing Digital de la
+              FEN, Universidad de Chile.
+            </p>
           </div>
           <aside className="self-start rounded-xl border border-linea bg-blanco p-7">
             <h2 className="text-lg font-semibold">Qué recibes</h2>
@@ -128,7 +162,7 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
         )}
       </section>
 
-      <Faq items={[s.pregunta]} titulo="Pregunta frecuente" />
+      <Faq items={s.preguntas} titulo={s.preguntas.length > 1 ? "Preguntas frecuentes" : "Pregunta frecuente"} />
       <Cierre />
     </>
   );

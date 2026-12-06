@@ -3,11 +3,19 @@ import { getPosts } from "@/lib/blog";
 import { servicios } from "@/lib/servicios";
 
 // Devuelve un 404 real (no un 200 con "noindex") para URLs de artículos o servicios que no existen.
-const fijas = new Set(["", "blog", "servicios", "nosotros", "contacto"]);
+const fijas = new Set(["", "blog", "servicios", "nosotros", "contacto", "consultoria-en-seo"]);
 const posts = new Set(getPosts().map((p) => p.slug));
 const servs = new Set(servicios.map((s) => s.slug));
 
+const DOMINIO = "pongaleseo.cl";
+
 export function proxy(req: NextRequest) {
+  // Una sola versión del dominio: www.pongaleseo.cl → pongaleseo.cl (301).
+  const host = (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "").split(":")[0];
+  if (host === `www.${DOMINIO}`) {
+    return NextResponse.redirect(`https://${DOMINIO}${req.nextUrl.pathname}${req.nextUrl.search}`, 301);
+  }
+
   const partes = req.nextUrl.pathname.split("/").filter(Boolean);
   const [a, b] = partes;
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import { canales, site } from "@/lib/site";
+import { canales, personaRef, site } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
@@ -38,7 +38,8 @@ const organizacion = {
   "@type": "ProfessionalService",
   "@id": `${site.url}/#organizacion`,
   name: site.name,
-  url: site.url,
+  url: `${site.url}/`,
+  founder: personaRef,
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "customer service",
@@ -70,7 +71,7 @@ const organizacion = {
       itemOffered: {
         "@type": "Service",
         name: s.nombre,
-        url: `${site.url}/servicios/${s.slug}`,
+        url: `${site.url}/servicios/${s.slug}/`,
       },
     })),
   },

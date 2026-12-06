@@ -8,13 +8,21 @@ const nextConfig: NextConfig = {
   // URLs del WordPress anterior que cambian de nombre (301 permanentes)
   async redirects() {
     return [
+      // www.pongaleseo.cl → pongaleseo.cl (301) para archivos (robots, sitemap, imágenes).
+      // Las páginas las redirige src/proxy.ts.
+      {
+        source: "/:path(.*\\..*)",
+        has: [{ type: "host", value: "www.pongaleseo.cl" }],
+        destination: "https://pongaleseo.cl/:path",
+        statusCode: 301,
+      },
       { source: "/contact", destination: "/contacto/", statusCode: 301 },
       { source: "/about", destination: "/nosotros/", statusCode: 301 },
-      { source: "/consultoria-en-seo", destination: "/servicios/", statusCode: 301 },
       { source: "/home", destination: "/", statusCode: 301 },
       { source: "/category/:path*", destination: "/blog/", statusCode: 301 },
       { source: "/author/:path*", destination: "/nosotros/", statusCode: 301 },
       { source: "/feed", destination: "/blog/", statusCode: 301 },
+      { source: "/consultor-seo", destination: "/consultoria-en-seo/", statusCode: 301 },
       { source: "/servicios/produccion-de-contenido-citable", destination: "/servicios/produccion-de-contenidos-geo/", statusCode: 301 },
       { source: "/wp-content/uploads/:year/:month/:file", destination: "/blog/img/:file", statusCode: 301 },
     ];
