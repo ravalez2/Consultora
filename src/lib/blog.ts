@@ -9,8 +9,37 @@ export type Post = {
   date: string;
   modified: string;
   image: string | null;
+  imageAlt: string;
+  // Tema del blog al que pertenece el artículo (ver `temas`).
+  tema: TemaId;
+  // ID del video de YouTube asociado (ver src/lib/videos.ts).
+  video?: string;
   html: string;
 };
+
+export type TemaId = "geo" | "fundamentos" | "estrategia";
+
+// Los tres temas (hubs) del blog. Cada artículo pertenece a uno.
+export const temas: { id: TemaId; nombre: string; intro: string }[] = [
+  {
+    id: "geo",
+    nombre: "GEO y búsqueda con IA",
+    intro:
+      "Cómo aparecer y ser citado en los AI Overviews, AI Mode, ChatGPT y otros motores de IA, y qué cambia en la forma de medir el SEO.",
+  },
+  {
+    id: "fundamentos",
+    nombre: "Fundamentos de SEO",
+    intro:
+      "Las bases que sostienen todo lo demás: qué es el posicionamiento, cómo indexa Google, cómo investigar palabras clave y cómo organizar tus contenidos por temas.",
+  },
+  {
+    id: "estrategia",
+    nombre: "Estrategia y medición",
+    intro:
+      "Cómo encaja el SEO en el marketing digital, cuánto cuesta, cómo se combina con SEM y qué indicadores mirar para saber si está funcionando.",
+  },
+];
 
 type Raw = Omit<Post, "seoTitle"> & { seoTitle: string | null };
 

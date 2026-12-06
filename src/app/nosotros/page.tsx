@@ -1,15 +1,22 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { Cierre } from "@/components/Cierre";
 import { Canales } from "@/components/Canales";
 import { JsonLd } from "@/components/JsonLd";
-import { canales, site } from "@/lib/site";
+import { perfilesPersona, persona, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Nosotros",
+  title: "Rafael Vásquez González, consultor SEO y GEO",
   description:
     "Póngale SEO une experiencia en SEO, growth y contenidos en grandes marcas con investigación aplicada en visibilidad en motores de IA.",
   alternates: { canonical: "/nosotros/" },
+  openGraph: {
+    title: "Rafael Vásquez González, consultor SEO y GEO | Póngale SEO",
+    description:
+      "Póngale SEO une experiencia en SEO, growth y contenidos en grandes marcas con investigación aplicada en visibilidad en motores de IA.",
+    url: "/nosotros/",
+  },
 };
 
 // Edita estos textos con la información real del equipo.
@@ -34,16 +41,70 @@ export default function NosotrosPage() {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "Person",
-          "@id": `${site.url}/nosotros/#rafael`,
-          name: "Rafael Vásquez González",
-          jobTitle: "Consultor SEO y GEO",
-          image: `${site.url}/img/rafael-vasquez-gonzalez.jpg`,
-          url: `${site.url}/nosotros/`,
-          worksFor: { "@id": `${site.url}/#organizacion` },
-          alumniOf: "Pontificia Universidad Católica de Chile",
-          knowsAbout: ["SEO", "GEO", "AEO", "Growth marketing"],
-          sameAs: canales.map((c) => c.url),
+          "@graph": [
+            {
+              "@type": "ProfilePage",
+              "@id": `${site.url}/nosotros/`,
+              url: `${site.url}/nosotros/`,
+              name: "Rafael Vásquez González, consultor SEO y GEO en Chile",
+              inLanguage: "es-CL",
+              mainEntity: { "@id": persona.id },
+            },
+            {
+              "@type": "Person",
+              "@id": persona.id,
+              name: persona.nombre,
+              alternateName: "Rafael Vásquez, Póngale SEO",
+              jobTitle: persona.cargo,
+              description:
+                "Consultor SEO y GEO en Chile, fundador de Póngale SEO, con más de 15 años en marketing digital, SEO y growth en la banca chilena. Docente del módulo de SEO del Diplomado de Marketing Digital de la FEN, Universidad de Chile.",
+              image: persona.imagen,
+              url: `${site.url}/nosotros/`,
+              worksFor: { "@id": `${site.url}/#organizacion` },
+              nationality: { "@type": "Country", name: "Chile" },
+              homeLocation: { "@type": "Place", name: "Santiago, Chile" },
+              alumniOf: {
+                "@type": "CollegeOrUniversity",
+                name: "Pontificia Universidad Católica de Chile",
+                url: "https://www.uc.cl/",
+              },
+              affiliation: {
+                "@type": "CollegeOrUniversity",
+                name: "Facultad de Economía y Negocios, Universidad de Chile",
+                url: "https://fen.uchile.cl/",
+              },
+              hasCredential: [
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "degree",
+                  name: "Magíster en Procesamiento y Gestión de la Información",
+                  recognizedBy: { "@type": "CollegeOrUniversity", name: "Pontificia Universidad Católica de Chile" },
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "certificate",
+                  name: "Certificación en SEO",
+                  recognizedBy: { "@type": "Organization", name: "Moz Academy" },
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "certificate",
+                  name: "Certificación en growth",
+                  recognizedBy: { "@type": "Organization", name: "Reforge" },
+                },
+              ],
+              knowsAbout: [
+                "SEO",
+                "Generative Engine Optimization (GEO)",
+                "Answer Engine Optimization (AEO)",
+                "AI Overviews",
+                "SEO técnico",
+                "Growth marketing",
+                "SEO para la banca",
+              ],
+              sameAs: perfilesPersona(),
+            },
+          ],
         }}
       />
       <section className="mx-auto max-w-6xl px-5 pb-20 pt-14 sm:px-8 md:pt-20">
@@ -83,6 +144,25 @@ export default function NosotrosPage() {
             <p>
               Es magíster en Procesamiento y Gestión de la Información de la PUC, con
               certificaciones en SEO de Moz Academy y Reforge.
+            </p>
+            <p>
+              Fuera de Póngale SEO publica su trayectoria, charlas y docencia en{" "}
+              <a href={persona.sitioPersonal} rel="me" className="font-medium text-cobalto underline underline-offset-4">
+                rafaelvasquez.info
+              </a>
+              {persona.linkedin && (
+                <>
+                  {" "}y en{" "}
+                  <a href={persona.linkedin} rel="me noopener noreferrer" target="_blank" className="font-medium text-cobalto underline underline-offset-4">
+                    LinkedIn
+                  </a>
+                </>
+              )}
+              . Si buscas un consultor para tu marca, revisa cómo trabaja en{" "}
+              <Link href="/consultoria-en-seo/" className="font-medium text-cobalto underline underline-offset-4">
+                consultoría SEO en Chile
+              </Link>
+              .
             </p>
           </div>
         </div>

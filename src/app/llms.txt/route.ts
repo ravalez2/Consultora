@@ -28,7 +28,8 @@ export function GET() {
     "",
     "## Páginas",
     "",
-    `- [Nosotros](${site.url}/nosotros/)`,
+    `- [Consultor SEO en Chile](${site.url}/consultoria-en-seo/): Rafael Vásquez González, consultor SEO y GEO en Chile.`,
+    `- [Nosotros: Rafael Vásquez González](${site.url}/nosotros/)`,
     `- [Contacto](${site.url}/contacto/)`,
     "",
   ].join("\n");

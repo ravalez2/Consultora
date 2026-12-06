@@ -45,6 +45,31 @@ export const canales = [
   },
 ];
 
+// Rafael como entidad (schema Person). Se declara completa en /nosotros/ y el resto
+// de las páginas la referencia por su @id, para que Google la lea como una sola persona.
+export const persona = {
+  id: `${site.url}/nosotros/#rafael`,
+  nombre: "Rafael Vásquez González",
+  cargo: "Consultor SEO y GEO",
+  imagen: `${site.url}/img/rafael-vasquez-gonzalez.jpg`,
+  // Perfiles propios fuera de las redes de Póngale SEO. Deja vacío lo que no quieras mostrar.
+  linkedin: "", // Pega aquí la URL de tu perfil de LinkedIn (https://www.linkedin.com/in/...)
+  sitioPersonal: "https://rafaelvasquez.info/",
+};
+
+// Referencia corta a Rafael para usar dentro de otros schemas (author, founder).
+export const personaRef = {
+  "@type": "Person",
+  "@id": persona.id,
+  name: persona.nombre,
+  url: `${site.url}/nosotros/`,
+};
+
+// Todos los perfiles que identifican a Rafael (sameAs).
+export function perfilesPersona() {
+  return [persona.linkedin, persona.sitioPersonal, ...canales.map((c) => c.url)].filter(Boolean);
+}
+
 export const nav = [
   { href: "/servicios", label: "Servicios" },
   { href: "/blog", label: "Blog" },

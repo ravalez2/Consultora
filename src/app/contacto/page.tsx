@@ -2,9 +2,14 @@ import type { Metadata } from "next";
 import { Formulario } from "./Formulario";
 
 export const metadata: Metadata = {
-  title: "Contacto",
+  title: "Contacto: conversemos sobre SEO y GEO",
   description: "Conversemos sobre el posicionamiento de tu marca en Google y en las respuestas de la IA.",
   alternates: { canonical: "/contacto/" },
+  openGraph: {
+    title: "Contacto: conversemos sobre SEO y GEO | Póngale SEO",
+    description: "Conversemos sobre el posicionamiento de tu marca en Google y en las respuestas de la IA.",
+    url: "/contacto/",
+  },
 };
 
 const pasos = [
