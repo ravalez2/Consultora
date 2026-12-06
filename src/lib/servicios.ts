@@ -143,7 +143,7 @@ export const faqs = [
     a: "Sí. Además de la consultoría, producimos guiones, videos, podcasts, notas y contenido para redes optimizados para GEO, con edición periodística y equipo audiovisual propio.",
   },
   {
-    q: "¿Con qué tipo de empresas trabajan?",
-    a: "Con empresas que dependen de ser encontradas: servicios, retail, educación, turismo y servicios financieros, entre otras.",
+    q: "¿Quién es Rafael Vásquez González?",
+    a: "Rafael Vásquez González es el fundador de Póngale SEO y consultor en SEO y GEO en Chile. Tiene más de 15 años en marketing digital, SEO y growth, liderando equipos de medios, growth y SEO en la banca: Santander, BCI, BICE y Scotiabank. Es docente del módulo de SEO del Diplomado de Marketing Digital de la FEN, Universidad de Chile, y ha sido speaker en SEO Day, SEO Night, CRIC Chile y el Summit Duoc 2026.",
   },
 ];
