@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { nav, site } from "@/lib/site";
+import { MenuMovil } from "./MenuMovil";
 
 export function Logo() {
   return (
@@ -37,6 +38,7 @@ export function Header() {
           >
             Conversemos
           </Link>
+          <MenuMovil />
         </nav>
       </div>
     </header>
