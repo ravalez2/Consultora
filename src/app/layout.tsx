@@ -40,6 +40,13 @@ const organizacion = {
   name: site.name,
   url: `${site.url}/`,
   founder: personaRef,
+  logo: {
+    "@type": "ImageObject",
+    url: `${site.url}/img/logo-pongale-seo-cuadrado.png`,
+    width: 600,
+    height: 600,
+  },
+  image: `${site.url}/img/logo-pongale-seo-cuadrado.png`,
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "customer service",

@@ -3,14 +3,14 @@ import { nav, site } from "@/lib/site";
 
 export function Logo() {
   return (
-    <span className="inline-flex items-center gap-2.5 font-semibold tracking-tight text-tinta">
-      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
-        <rect x="1" y="9" width="5" height="12" fill="currentColor" />
-        <rect x="8.5" y="5" width="5" height="16" fill="currentColor" />
-        <rect x="16" y="1" width="5" height="20" fill="#2443c4" />
-      </svg>
-      {site.name}
-    </span>
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src="/img/logo-pongale-seo.png"
+      alt={site.name}
+      width={419}
+      height={160}
+      className="h-10 w-auto"
+    />
   );
 }
 

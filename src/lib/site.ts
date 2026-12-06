@@ -53,7 +53,7 @@ export const persona = {
   cargo: "Consultor SEO y GEO",
   imagen: `${site.url}/img/rafael-vasquez-gonzalez.jpg`,
   // Perfiles propios fuera de las redes de Póngale SEO. Deja vacío lo que no quieras mostrar.
-  linkedin: "", // Pega aquí la URL de tu perfil de LinkedIn (https://www.linkedin.com/in/...)
+  linkedin: "https://www.linkedin.com/in/rafaelvasquezgonzalez/",
   sitioPersonal: "https://rafaelvasquez.info/",
 };
 
