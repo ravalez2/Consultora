@@ -8,12 +8,12 @@ export function Canales() {
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 md:grid-cols-[1fr_1.5fr]">
         <div>
           <h2 id="canales" className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            Compartimos lo que aprendemos
+            El contenido de Rafael Vásquez González
           </h2>
           <p className="mt-4 max-w-[46ch] text-lg leading-relaxed text-gris">
-            Creamos contenido para compartir buenas prácticas de SEO y GEO y ayudar a más personas
-            y marcas a posicionarse en Google y en las respuestas de la IA. Contamos qué funciona,
-            qué cambió y cómo aplicarlo, en el formato que prefieras.
+            Rafael Vásquez González crea contenido para compartir buenas prácticas de SEO y GEO y
+            ayudar a más personas y marcas a posicionarse en Google y en las respuestas de la IA.
+            Cuenta qué funciona, qué cambió y cómo aplicarlo, en el formato que prefieras.
           </p>
         </div>
         <ul className="divide-y divide-linea border-y border-linea">
