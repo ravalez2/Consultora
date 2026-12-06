@@ -4,6 +4,7 @@ import { RespuestaIA } from "@/components/RespuestaIA";
 import { LineaProduccion } from "@/components/LineaProduccion";
 import { Faq } from "@/components/Faq";
 import { Cierre } from "@/components/Cierre";
+import { YAhoraQue } from "@/components/YAhoraQue";
 import { faqs } from "@/lib/servicios";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -71,6 +72,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <YAhoraQue />
 
       <section aria-labelledby="linea" className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <div className="max-w-2xl">
