@@ -33,8 +33,8 @@ export default function Home() {
     <>
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-14 sm:px-8 md:grid-cols-[1.05fr_1fr] md:pt-24">
         <div>
-          <h1 className="text-[2.6rem] font-semibold leading-[1.04] tracking-[-0.03em] sm:text-6xl">
-            Que la IA te cite cuando tus clientes preguntan.
+          <h1 className="text-[2.3rem] font-semibold leading-[1.06] tracking-[-0.03em] sm:text-[3.4rem]">
+            Consultoría en SEO&nbsp;y&nbsp;GEO, que la IA te cite cuando los clientes pregunten.
           </h1>
           <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-gris">
             Somos una consultora de posicionamiento en buscadores. Trabajamos SEO, GEO y AEO para
