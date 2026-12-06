@@ -82,7 +82,11 @@ export default async function PostPage({ params }: PageProps<"/[slug]">) {
           {p.title}
         </h1>
         <p className="mt-5 text-[15px] text-gris">
-          Por Rafael Vásquez González. Publicado el{" "}
+          Por{" "}
+          <Link href="/nosotros/" rel="author" className="font-medium text-tinta underline underline-offset-4 hover:text-cobalto">
+            Rafael Vásquez González
+          </Link>
+          . Publicado el{" "}
           <time dateTime={p.date}>{formatearFecha(p.date)}</time>
           {p.modified.slice(0, 10) !== p.date.slice(0, 10) && (
             <>
