@@ -127,6 +127,10 @@ export function getServicio(slug: string) {
 
 export const faqs = [
   {
+    q: "¿Por qué contratar una consultora de SEO y GEO si la IA hoy hace todo?",
+    a: "Usamos la IA todos los días para acelerar análisis, investigación y producción. Lo que no entrega es criterio: decidir qué sirve y qué no para tu negocio, entendiendo tus objetivos y a tus clientes. Además, la IA le da la misma respuesta a tu competencia, y para que te cite necesitas lo que ella no puede generar: experiencia real, datos propios y contenidos con autoridad. Nosotros ponemos ese criterio, producimos los contenidos y nos hacemos cargo de medir los resultados.",
+  },
+  {
     q: "¿Qué es GEO?",
     a: "GEO (Generative Engine Optimization) es optimizar tu marca y tus contenidos para aparecer y ser citado en respuestas generadas por IA, como ChatGPT, Gemini, Perplexity o los AI Overviews de Google.",
   },
