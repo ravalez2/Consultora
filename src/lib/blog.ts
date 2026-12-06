@@ -25,13 +25,13 @@ export const temas: { id: TemaId; nombre: string; intro: string }[] = [
     id: "geo",
     nombre: "GEO y búsqueda con IA",
     intro:
-      "Cómo aparecer y ser citado en los AI Overviews, AI Mode, ChatGPT y otros motores de IA, y qué cambia en la forma de medir el SEO.",
+      "Cómo aparecer y ser citado en los AI Overviews, AI Mode, ChatGPT y otros motores de IA, qué cambia en la forma de medir el SEO y qué se mantiene igual. Es el tema que más investigo y experimento.",
   },
   {
     id: "fundamentos",
     nombre: "Fundamentos de SEO",
     intro:
-      "Las bases que sostienen todo lo demás: qué es el posicionamiento, cómo indexa Google, cómo investigar palabras clave y cómo organizar tus contenidos por temas.",
+      "Las bases que sostienen todo lo demás: qué es el posicionamiento, cómo indexa Google, cómo investigar palabras clave y cómo organizar tus contenidos por temas. Si estás partiendo en SEO, empieza por aquí.",
   },
   {
     id: "estrategia",
