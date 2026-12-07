@@ -28,6 +28,12 @@ const nextConfig: NextConfig = {
         destination: "/como-aparecer-en-el-resumen-con-ia-de-google/",
         statusCode: 301,
       },
+      // "El SEO no murió" se fusionó con Search Everywhere Optimization.
+      {
+        source: "/el-seo-no-murio-se-transformo-en-la-era-de-la-inteligencia-artificial",
+        destination: "/seo-search-everywhere-optimization-estar-presente-donde-los-usuarios-buscan/",
+        statusCode: 301,
+      },
       { source: "/consultor-seo", destination: "/consultoria-en-seo/", statusCode: 301 },
       { source: "/servicios/produccion-de-contenido-citable", destination: "/servicios/produccion-de-contenidos-geo/", statusCode: 301 },
       { source: "/wp-content/uploads/:year/:month/:file", destination: "/blog/img/:file", statusCode: 301 },
