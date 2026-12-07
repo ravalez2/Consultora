@@ -12,6 +12,14 @@ export type Video = {
 };
 
 export const videos: Record<string, Video> = {
+  "2WlgAFk4C_s": {
+    id: "2WlgAFk4C_s",
+    titulo: "Modelo Triple A, \"AAA\" para optimización GEO, SEO & AEO.",
+    descripcion: "Anclas, Anatomía y Autoridad. Son las \"AAA\" que te ayudarán a comenzar una estrategia para posicionarte en los resultados de la IA (SEO, GEO, AEO).",
+    publicado: "2026-12-07T05:41:41-08:00",
+    segundos: 194,
+    short: true,
+  },
   "ICNZMvcS-9g": {
     id: "ICNZMvcS-9g",
     titulo: "¿Qué son las intenciones de búsqueda?",
