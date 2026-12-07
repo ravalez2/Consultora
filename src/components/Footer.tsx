@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { canales, nav, site } from "@/lib/site";
+import { IconoCanal } from "@/components/IconoCanal";
 import { servicios } from "@/lib/servicios";
 import { Logo } from "./Header";
 
@@ -48,7 +49,13 @@ export function Footer() {
           <ul className="mt-4 space-y-2.5 text-[15px] text-gris">
             {canales.map((c) => (
               <li key={c.url}>
-                <a href={c.url} target="_blank" rel="me noopener noreferrer" className="hover:text-tinta">
+                <a
+                  href={c.url}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  className="inline-flex items-center gap-2.5 hover:text-tinta"
+                >
+                  <IconoCanal plataforma={c.plataforma} className="size-4 shrink-0" />
                   {c.plataforma === "Spotify" ? "Podcast en Spotify" : `${c.plataforma} ${c.usuario}`}
                 </a>
               </li>
