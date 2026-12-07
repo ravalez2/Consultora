@@ -12,6 +12,14 @@ export type Video = {
 };
 
 export const videos: Record<string, Video> = {
+  "ICNZMvcS-9g": {
+    id: "ICNZMvcS-9g",
+    titulo: "¿Qué son las intenciones de búsqueda?",
+    descripcion: "Las categorías de intención de búsqueda en SEO: formas de clasificar cómo buscan las personas para posicionar con las respuestas correctas.",
+    publicado: "2026-11-18T13:15:21-08:00",
+    segundos: 154,
+    short: true,
+  },
   "1YOVnsthLzc": {
     id: "1YOVnsthLzc",
     titulo: "¿Cómo aparecer en el resumen de la IA de Google?",
