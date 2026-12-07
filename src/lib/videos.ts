@@ -20,14 +20,6 @@ export const videos: Record<string, Video> = {
     segundos: 154,
     short: true,
   },
-  qWeD3prDqh4: {
-    id: "qWeD3prDqh4",
-    titulo: "¿Qué es el GEO? Generative Engine Optimization",
-    descripcion: "Qué es el GEO y por qué posicionar en los resultados creados con IA es clave para entender el SEO de hoy.",
-    publicado: "2025-05-24T09:28:49-07:00",
-    segundos: 70,
-    short: true,
-  },
   q5dgj6WUFeQ: {
     id: "q5dgj6WUFeQ",
     titulo: "El SEO no es gratis",
