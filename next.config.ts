@@ -22,6 +22,12 @@ const nextConfig: NextConfig = {
       { source: "/category/:path*", destination: "/blog/", statusCode: 301 },
       { source: "/author/:path*", destination: "/nosotros/", statusCode: 301 },
       { source: "/feed", destination: "/blog/", statusCode: 301 },
+      // Artículo "Qué es GEO" (2025) eliminado: lo reemplaza la guía de AI Overviews.
+      {
+        source: "/que-es-el-generative-engine-optimization-geo-importa-tanto-como-el-seo",
+        destination: "/como-aparecer-en-el-resumen-con-ia-de-google/",
+        statusCode: 301,
+      },
       { source: "/consultor-seo", destination: "/consultoria-en-seo/", statusCode: 301 },
       { source: "/servicios/produccion-de-contenido-citable", destination: "/servicios/produccion-de-contenidos-geo/", statusCode: 301 },
       { source: "/wp-content/uploads/:year/:month/:file", destination: "/blog/img/:file", statusCode: 301 },
