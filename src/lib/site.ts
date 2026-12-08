@@ -3,7 +3,7 @@ export const site = {
   name: "Póngale SEO",
   tagline: "Consultora de posicionamiento en buscadores y motores de IA",
   description:
-    "Póngale SEO es una consultora chilena de posicionamiento en buscadores. Hacemos SEO, GEO y AEO: diagnóstico, auditorías, planes de optimización y producción de videos, podcasts, notas y contenidos para redes que los motores de IA pueden citar.",
+    "Póngale SEO es la consultora de posicionamiento en buscadores de Rafael Vásquez González, en Chile. Trabaja SEO, GEO y AEO: diagnóstico, auditorías, planes de optimización y producción de videos, podcasts, notas y contenidos para redes que los motores de IA pueden citar.",
   // Cambia NEXT_PUBLIC_SITE_URL en Hostinger cuando tengas el dominio definitivo.
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://pongaleseo.cl").replace(/\/$/, ""),
   // Casilla que recibe los mensajes del formulario. No se muestra en el sitio.
@@ -73,6 +73,6 @@ export function perfilesPersona() {
 export const nav = [
   { href: "/servicios", label: "Servicios" },
   { href: "/blog", label: "Blog" },
-  { href: "/nosotros", label: "Nosotros" },
+  { href: "/nosotros", label: "Sobre mí" },
   { href: "/contacto", label: "Contacto" },
 ];

@@ -19,10 +19,9 @@ export const metadata: Metadata = {
   },
 };
 
-// Edita estos textos con la información real del equipo.
 const principios = [
   {
-    titulo: "Medimos antes de opinar",
+    titulo: "Mido antes de opinar",
     texto: "Cada recomendación parte de datos de tu categoría: búsquedas, respuestas de IA y fuentes citadas.",
   },
   {
@@ -31,7 +30,7 @@ const principios = [
   },
   {
     titulo: "SEO como base, IA como horizonte",
-    texto: "Los motores de IA se alimentan de la web. Por eso trabajamos ambos frentes a la vez.",
+    texto: "Los motores de IA se alimentan de la web. Por eso trabajo ambos frentes a la vez.",
   },
 ];
 
@@ -168,7 +167,7 @@ export default function NosotrosPage() {
         </div>
 
         <div className="mt-16 border-t border-linea pt-12">
-          <h2 className="text-2xl font-semibold tracking-tight">Cómo pensamos el trabajo</h2>
+          <h2 className="text-2xl font-semibold tracking-tight">Cómo pienso el trabajo</h2>
           <div className="mt-8 grid gap-10 md:grid-cols-3">
             {principios.map((p) => (
               <div key={p.titulo}>

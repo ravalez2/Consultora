@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const preguntas = [
   {
     q: "¿Por dónde conviene partir?",
-    a: "Recomendamos partir por la auditoría SEO/GEO. Muestra qué le impide a tu sitio posicionar en Google y aparecer en las respuestas de la IA, y deja una lista de hallazgos priorizada. Con eso queda claro qué otras etapas necesitas y en qué orden.",
+    a: "Recomiendo partir por la auditoría SEO/GEO. Muestra qué le impide a tu sitio posicionar en Google y aparecer en las respuestas de la IA, y deja una lista de hallazgos priorizada. Con eso queda claro qué otras etapas necesitas y en qué orden.",
   },
   {
     q: "¿Puedo contratar solo una etapa?",
@@ -70,7 +70,7 @@ export default function ServiciosPage() {
             <p className="mt-4 max-w-[60ch] text-lg leading-relaxed">
               Con la auditoría en la mano se ve qué más hace falta: medir la visibilidad de tu marca
               en la IA, armar un plan de trabajo para tu equipo, ordenar los contenidos por temas o
-              producirlos con nosotros.
+              producirlos conmigo.
             </p>
           </div>
           <div>

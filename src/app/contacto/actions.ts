@@ -19,7 +19,7 @@ export async function enviarContacto(
 ): Promise<EstadoContacto> {
   // Campo trampa para bots: las personas no lo ven ni lo llenan.
   if (limpiar(formData.get("sitio_web"), 200)) {
-    return { ok: true, mensaje: "Mensaje enviado. Te responderemos dentro de 1 día hábil." };
+    return { ok: true, mensaje: "Mensaje enviado. Te respondo dentro de 1 día hábil." };
   }
 
   const nombre = limpiar(formData.get("nombre"), 120);
@@ -33,7 +33,7 @@ export async function enviarContacto(
   const errores: EstadoContacto["errores"] = {};
   if (!nombre) errores.nombre = "Escribe tu nombre.";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errores.email = "Escribe un email válido, como nombre@empresa.cl.";
-  if (mensaje.length < 10) errores.mensaje = "Cuéntanos en al menos una frase qué necesitas.";
+  if (mensaje.length < 10) errores.mensaje = "Cuéntame en al menos una frase qué necesitas.";
   if (Object.keys(errores).length) {
     return { ok: false, mensaje: "Revisa los campos marcados.", errores, valores };
   }
@@ -43,7 +43,7 @@ export async function enviarContacto(
     console.error("Formulario de contacto: faltan variables SMTP_HOST, SMTP_USER o SMTP_PASS.");
     return {
       ok: false,
-      mensaje: "No pudimos enviar el mensaje en este momento. Inténtalo de nuevo en unos minutos.",
+      mensaje: "No pude enviar el mensaje en este momento. Inténtalo de nuevo en unos minutos.",
       valores,
     };
   }
@@ -76,10 +76,10 @@ export async function enviarContacto(
     console.error("Formulario de contacto: error al enviar", e);
     return {
       ok: false,
-      mensaje: "No pudimos enviar el mensaje. Revisa tu conexión e inténtalo de nuevo.",
+      mensaje: "No pude enviar el mensaje. Revisa tu conexión e inténtalo de nuevo.",
       valores,
     };
   }
 
-  return { ok: true, mensaje: "Mensaje enviado. Te responderemos dentro de 1 día hábil." };
+  return { ok: true, mensaje: "Mensaje enviado. Te respondo dentro de 1 día hábil." };
 }
