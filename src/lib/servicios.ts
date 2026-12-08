@@ -154,7 +154,7 @@ export const servicios: Servicio[] = [
     bloque: {
       titulo: "Cómo producimos",
       items: [
-        "Edición periodística de cada pieza",
+        "Edición de cada pieza a cargo de profesionales de comunicación social",
         "Producción audiovisual de principio a fin",
         "Equipo propio de cámaras, micrófonos e iluminación",
         "Grabación, edición y publicación",
@@ -164,7 +164,7 @@ export const servicios: Servicio[] = [
       "Marcas que necesitan aparecer en las respuestas de la IA y no tienen un equipo de producción dedicado al posicionamiento.",
     pasos: [
       { titulo: "Guion con objetivo de búsqueda", texto: "Cada pieza parte de una pregunta real de tu categoría y de un guion que la responde en los primeros segundos o líneas." },
-      { titulo: "Grabación y edición", texto: "Grabamos con equipo propio de cámaras, micrófonos e iluminación, con edición periodística para que el contenido sea preciso y verificable." },
+      { titulo: "Grabación y edición", texto: "Grabamos con equipo propio de cámaras, micrófonos e iluminación, con la edición a cargo de profesionales de comunicación social, para que el contenido sea preciso y verificable." },
       { titulo: "Publicación optimizada", texto: "Publicamos con títulos, descripciones, capítulos, subtítulos y transcripciones pensados para que buscadores y motores de IA entiendan de qué trata cada pieza." },
       { titulo: "Un contenido, varios formatos", texto: "De un mismo tema sacamos el video largo, los cortos para redes, el episodio de podcast y la nota escrita para tu sitio, enlazados entre sí." },
       { titulo: "Seguimiento", texto: "Medimos si las piezas aparecen en Google, en YouTube y en las respuestas de IA para las preguntas que atacan." },
@@ -200,7 +200,7 @@ export const faqs = [
   },
   {
     q: "¿Producen videos y podcasts?",
-    a: "Sí. Además de la consultoría, producimos guiones, videos, podcasts, notas y contenido para redes optimizados para GEO, con edición periodística y equipo audiovisual propio.",
+    a: "Sí. Además de la consultoría, producimos guiones, videos, podcasts, notas y contenido para redes optimizados para GEO, con edición a cargo de profesionales de comunicación social y equipo audiovisual propio.",
   },
   {
     q: "¿Quién es Rafael Vásquez González?",
