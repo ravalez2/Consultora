@@ -40,7 +40,7 @@ const preguntas = [
   },
   {
     q: "¿Cuánto cobra un consultor SEO en Chile?",
-    a: "Depende del alcance: no cuesta lo mismo un diagnóstico de una pyme que la auditoría de un ecommerce con miles de páginas. En Póngale SEO cotizamos después de una primera conversación, y recomendamos partir por la auditoría SEO/GEO.",
+    a: "Depende del alcance: no cuesta lo mismo un diagnóstico de una pyme que la auditoría de un ecommerce con miles de páginas. Cotizo después de una primera conversación, y recomiendo partir por la auditoría SEO/GEO.",
   },
   {
     q: "¿Conviene más un consultor SEO o una agencia?",

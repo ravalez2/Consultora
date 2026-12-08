@@ -9,7 +9,7 @@ export function Cierre() {
             Conversemos sobre tu marca.
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-papel/70">
-            Cuéntanos dónde quieres aparecer y qué contenidos tienes hoy. Te contactamos a la
+            Cuéntame dónde quieres aparecer y qué contenidos tienes hoy. Te contacto a la
             brevedad.
           </p>
         </div>

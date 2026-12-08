@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 };
 
 const pasos = [
-  "Nos cuentas qué necesitas en este formulario.",
-  "Te contactamos a la brevedad.",
+  "Me cuentas qué necesitas en este formulario.",
+  "Te contacto a la brevedad.",
 ];
 
 const sugerencias = [
@@ -41,11 +41,11 @@ const preguntas = [
   },
   {
     q: "¿También trabajan la presencia de mi marca en ChatGPT y los AI Overviews?",
-    a: "Sí. Trabajamos SEO y GEO a la vez: que tu sitio posicione en Google y que los motores de IA, como ChatGPT, Gemini, Perplexity y los AI Overviews, mencionen tu marca y la citen como fuente.",
+    a: "Sí. Trabajo SEO y GEO a la vez: que tu sitio posicione en Google y que los motores de IA, como ChatGPT, Gemini, Perplexity y los AI Overviews, mencionen tu marca y la citen como fuente.",
   },
   {
     q: "¿Puedo escribir si solo tengo una duda?",
-    a: "Sí. No necesitas tener un proyecto definido: cuéntanos qué te preocupa y vemos juntos si tiene sentido trabajar en conjunto.",
+    a: "Sí. No necesitas tener un proyecto definido: cuéntame qué te preocupa y vemos juntos si tiene sentido trabajar en conjunto.",
   },
 ];
 
@@ -58,7 +58,7 @@ export default function ContactoPage() {
           Conversemos
         </h1>
         <p className="mt-5 max-w-[42ch] text-lg leading-relaxed text-gris">
-          Cuéntanos qué necesitas: posicionar tu sitio, aparecer en las respuestas de la IA o producir
+          Cuéntame qué necesitas: posicionar tu sitio, aparecer en las respuestas de la IA o producir
           contenidos para lograrlo. Vemos juntos por dónde partir.
         </p>
         <ol className="mt-10 space-y-5">
@@ -72,7 +72,7 @@ export default function ContactoPage() {
           ))}
         </ol>
 
-        <h2 className="mt-12 text-xl font-semibold tracking-tight">Qué conviene contarnos</h2>
+        <h2 className="mt-12 text-xl font-semibold tracking-tight">Qué conviene contarme</h2>
         <p className="mt-3 max-w-[46ch] leading-relaxed text-gris">
           No es obligatorio, pero si incluyes esto en tu mensaje la conversación parte con contexto:
         </p>
@@ -82,7 +82,7 @@ export default function ContactoPage() {
           ))}
         </ul>
         <p className="mt-6 max-w-[46ch] leading-relaxed text-gris">
-          Si quieres conocer antes cómo trabajamos, revisa los{" "}
+          Si quieres conocer antes cómo trabajo, revisa los{" "}
           <Link href="/servicios/" className="font-medium text-cobalto underline underline-offset-4">
             servicios
           </Link>{" "}

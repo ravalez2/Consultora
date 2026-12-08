@@ -18,7 +18,7 @@ export function Formulario() {
       <div role="status" className="rounded-xl border border-linea bg-blanco p-8">
         <h2 className="text-2xl font-semibold tracking-tight">Mensaje enviado</h2>
         <p className="mt-3 text-lg leading-relaxed text-gris">
-          Te responderemos dentro de 1 día hábil al email que nos dejaste.
+          Te respondo dentro de 1 día hábil al email que me dejaste.
         </p>
       </div>
     );

@@ -44,8 +44,8 @@ export default function Home() {
               Rafael Vásquez González
             </Link>
             , especializada en asesoría para posicionamiento en
-            buscadores. Trabajamos en SEO, GEO y AEO para que tu marca aparezca en Google y las
-            respuestas de los motores de búsqueda con IA. Además, producimos contenido optimizado
+            buscadores. Trabajo SEO, GEO y AEO para que tu marca aparezca en Google y las
+            respuestas de los motores de búsqueda con IA. Además, produzco contenido optimizado
             para que la IA lo cite.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
@@ -83,7 +83,7 @@ export default function Home() {
       <section aria-labelledby="linea" className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
         <div className="max-w-2xl">
           <h2 id="linea" className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            Cómo trabajamos
+            Cómo trabajo
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-gris">
             Cinco etapas, de la primera medición al contenido publicado. Puedes contratarlas

@@ -11,21 +11,21 @@ const grupos: { titulo: string; casos: Caso[] }[] = [
         situacion: "Ya te armaste la página en Next.js.",
         remate: "Póngale SEO a esa página.",
         texto:
-          "Revisamos que Google y la IA puedan leerla: rastreo, velocidad, metadatos, datos estructurados y respuestas claras en cada página.",
+          "Reviso que Google y la IA puedan leerla: rastreo, velocidad, metadatos, datos estructurados y respuestas claras en cada página.",
         servicio: "auditoria-seo-geo",
       },
       {
         situacion: "Ya compraste los micrófonos para tu podcast.",
         remate: "Póngale SEO a ese guion.",
         texto:
-          "Escribimos guiones que responden las preguntas de tu audiencia, con títulos, capítulos y transcripción para que cada episodio se pueda encontrar y citar.",
+          "Escribo guiones que responden las preguntas de tu audiencia, con títulos, capítulos y transcripción para que cada episodio se pueda encontrar y citar.",
         servicio: "produccion-de-contenidos-geo",
       },
       {
         situacion: "Ya empezaste a escribir en tu blog.",
         remate: "Póngale SEO a esos artículos.",
         texto:
-          "Definimos qué preguntas debe responder cada artículo y cómo estructurarlo para que posicione y la IA lo use como fuente.",
+          "Defino qué preguntas debe responder cada artículo y cómo estructurarlo para que posicione y la IA lo use como fuente.",
         servicio: "esquemas-de-contenido-citable",
       },
     ],
@@ -37,21 +37,21 @@ const grupos: { titulo: string; casos: Caso[] }[] = [
         situacion: "Ya grabaste tu video para YouTube.",
         remate: "Póngale SEO a ese video.",
         texto:
-          "Optimizamos título, descripción, capítulos y transcripción para que el video aparezca en YouTube, en Google y en las respuestas de la IA.",
+          "Optimizo título, descripción, capítulos y transcripción para que el video aparezca en YouTube, en Google y en las respuestas de la IA.",
         servicio: "produccion-de-contenidos-geo",
       },
       {
         situacion: "Ya diste la charla y quedó grabada.",
         remate: "Póngale SEO a esa charla.",
         texto:
-          "La convertimos en artículo, clips y preguntas frecuentes para que tus ideas sigan apareciendo cuando alguien busque el tema.",
+          "La convierto en artículo, clips y preguntas frecuentes para que tus ideas sigan apareciendo cuando alguien busque el tema.",
         servicio: "esquemas-de-contenido-citable",
       },
       {
         situacion: "Ya publicas en redes todos los días.",
         remate: "Póngale SEO a esos posts.",
         texto:
-          "Ajustamos textos, subtítulos y temas para que tus publicaciones también funcionen como respuesta en buscadores y motores de IA.",
+          "Ajusto textos, subtítulos y temas para que tus publicaciones también funcionen como respuesta en buscadores y motores de IA.",
         servicio: "produccion-de-contenidos-geo",
       },
     ],
@@ -63,21 +63,21 @@ const grupos: { titulo: string; casos: Caso[] }[] = [
         situacion: "Ya le preguntaste a ChatGPT por tu categoría y tu marca no apareció.",
         remate: "Póngale GEO a tu marca.",
         texto:
-          "Medimos en qué preguntas apareces, quién aparece en tu lugar y qué fuentes cita la IA, y te decimos por dónde partir.",
+          "Mido en qué preguntas apareces, quién aparece en tu lugar y qué fuentes cita la IA, y te digo por dónde partir.",
         servicio: "diagnostico",
       },
       {
         situacion: "Ya bajó tu tráfico desde que Google muestra respuestas con IA.",
         remate: "Póngale GEO a ese contenido.",
         texto:
-          "Identificamos qué páginas perdieron clics y las reescribimos para que sean la fuente citada en esas respuestas.",
+          "Identifico qué páginas perdieron clics y las reescribo para que sean la fuente citada en esas respuestas.",
         servicio: "plan-de-optimizacion",
       },
       {
         situacion: "Ya tienes las preguntas que tus clientes te hacen todos los días.",
         remate: "Póngale AEO a esas respuestas.",
         texto:
-          "Las convertimos en contenido con respuestas directas y datos estructurados, listo para que Google y la IA lo muestren.",
+          "Las convierto en contenido con respuestas directas y datos estructurados, listo para que Google y la IA lo muestren.",
         servicio: "esquemas-de-contenido-citable",
       },
     ],
@@ -113,7 +113,7 @@ export function YAhoraQue() {
                     href={`/servicios/${c.servicio}/`}
                     className="mt-auto pt-5 text-[15px] font-medium text-cobalto underline-offset-4 hover:underline"
                   >
-                    Ver cómo lo hacemos
+                    Ver cómo lo hago
                   </Link>
                 </li>
               ))}

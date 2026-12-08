@@ -97,7 +97,7 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
             <h2 className="mt-12 text-2xl font-semibold tracking-tight">Para quién es</h2>
             <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{s.paraQuien}</p>
 
-            <h2 className="mt-12 text-2xl font-semibold tracking-tight">Cómo lo hacemos</h2>
+            <h2 className="mt-12 text-2xl font-semibold tracking-tight">Cómo lo hago</h2>
             <ol className="mt-6 max-w-[62ch] space-y-6">
               {s.pasos.map((paso, i) => (
                 <li key={paso.titulo} className="flex gap-4">
@@ -112,12 +112,12 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
               ))}
             </ol>
 
-            <h2 className="mt-12 text-2xl font-semibold tracking-tight">Nuestro criterio</h2>
+            <h2 className="mt-12 text-2xl font-semibold tracking-tight">Mi criterio</h2>
             <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{s.criterio}</p>
 
             <h2 className="mt-12 text-2xl font-semibold tracking-tight">Quién lo hace</h2>
             <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">
-              Lo lidera{" "}
+              Lo hace personalmente{" "}
               <Link href="/nosotros/" className="font-medium text-cobalto underline underline-offset-4">
                 {persona.nombre}
               </Link>
