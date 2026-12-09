@@ -254,7 +254,7 @@ export default function NosotrosPage() {
                 .
               </p>
               <p>
-                Es fotógrafo de producto, retrato y eventos (
+                Es fotógrafo de retrato y estudio (
                 <a href={persona.fotografia} rel="me noopener" target="_blank" className="font-medium text-cobalto underline underline-offset-4">
                   rafavasquezfoto.com
                 </a>
