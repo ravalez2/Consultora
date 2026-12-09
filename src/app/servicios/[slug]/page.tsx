@@ -125,7 +125,7 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
               banca chilena, y docente del módulo de SEO del Diplomado de Marketing Digital de la
               FEN, Universidad de Chile.{" "}
               {s.slug === "produccion-de-contenidos-geo"
-                ? "Es comunicador audiovisual y licenciado en comunicación social, dirigió el cortometraje de ficción Crecer (2009) y, entre otras cosas, es fotógrafo especializado en estudio y retrato."
+                ? "Es comunicador audiovisual y licenciado en comunicación social, dirigió el cortometraje de ficción Crecer (2009) y, aparte de dedicarse al marketing digital y al SEO, es fotógrafo con especialización en estudio y retrato."
                 : "Es magíster en Procesamiento y Gestión de la Información de la PUC, con formación en analítica digital y experiencia de usuario."}
             </p>
           </div>
