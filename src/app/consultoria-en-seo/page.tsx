@@ -166,6 +166,14 @@ export default function ConsultoriaSeoPage() {
             ejecutar. También soy docente del módulo de SEO del Diplomado de Marketing Digital de la
             FEN, Universidad de Chile.
           </p>
+          <p className="mt-4 max-w-[70ch] text-lg leading-relaxed">
+            En paralelo, he asesorado como consultor independiente a empresas de rubros muy
+            distintos, desde servicios legales y ecommerce hasta tecnología y seguros. Puedes ver{" "}
+            <Link href="/nosotros/#asesorias" className="font-medium text-cobalto underline underline-offset-4">
+              las empresas que han confiado en mi asesoría
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="mt-16 border-t border-linea pt-12">
