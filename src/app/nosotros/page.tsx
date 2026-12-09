@@ -31,6 +31,18 @@ const formacion = [
   { titulo: "Certificación en growth marketing", institucion: "Reforge" },
 ];
 
+// Asesorías independientes de Rafael (no son clientes de Póngale SEO ni sus empleadores).
+const asesorias = [
+  { empresa: "Grupo Defensa y Defensa Deudores", rubro: "Servicios legales", trabajo: "Auditoría SEO completa." },
+  { empresa: "Ultra Run", rubro: "Ecommerce deportivo", trabajo: "Campañas de conversión, asesoría en posicionamiento en buscadores e implementación de Google Shopping." },
+  { empresa: "Agencia Lampara", rubro: "Agencia de publicidad digital", trabajo: "Capacitación del equipo en posicionamiento en buscadores." },
+  { empresa: "JIDO App", rubro: "Carsharing", trabajo: "Campañas digitales de tráfico, conversión y descarga de la app." },
+  { empresa: "GSTI", rubro: "Servicios de tecnología", trabajo: "Campañas de Google Ads para la venta de cursos de arquitectura empresarial." },
+  { empresa: "Zurich Santander", rubro: "Seguros", trabajo: "Imagen corporativa: retratos fotográficos de toda la compañía, con un estudio montado en sus oficinas." },
+  { empresa: "Duschy", rubro: "Ecommerce de artículos para el hogar", trabajo: "Edición de videos de presentación de productos." },
+  { empresa: "Clínica Dental CEOS", rubro: "Salud dental", trabajo: "Imagen de marca, gráfica e identidad corporativa." },
+];
+
 const principios = [
   {
     titulo: "Mido antes de opinar",
@@ -263,6 +275,25 @@ export default function NosotrosPage() {
               </p>
             </div>
           </div>
+        </div>
+
+        <div id="asesorias" className="mt-16 scroll-mt-24 border-t border-linea pt-12">
+          <h2 className="text-2xl font-semibold tracking-tight">Empresas que han confiado en mi asesoría</h2>
+          <p className="mt-4 max-w-[70ch] text-lg leading-relaxed">
+            Además de mi trabajo a tiempo completo en la banca, llevo años asesorando a empresas
+            como consultor independiente en marketing digital, marca, campañas y SEO. Póngale SEO es
+            la forma en que hoy ordeno ese trabajo, ahora enfocado en buscadores y en la IA.
+          </p>
+          <ul className="mt-8 grid gap-x-12 gap-y-6 md:grid-cols-2">
+            {asesorias.map((a) => (
+              <li key={a.empresa} className="border-l-2 border-linea pl-4">
+                <p className="font-semibold">
+                  {a.empresa} <span className="font-normal text-gris">· {a.rubro}</span>
+                </p>
+                <p className="mt-1 leading-relaxed text-gris">{a.trabajo}</p>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="mt-16 border-t border-linea pt-12">
