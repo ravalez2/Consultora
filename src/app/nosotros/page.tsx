@@ -35,10 +35,10 @@ const formacion = [
 const asesorias = [
   { empresa: "Grupo Defensa y Defensa Deudores", rubro: "Servicios legales", trabajo: "Auditoría SEO completa." },
   { empresa: "Ultra Run", rubro: "Ecommerce deportivo", trabajo: "Campañas de conversión, asesoría en posicionamiento en buscadores e implementación de Google Shopping." },
-  { empresa: "Agencia Lampara", rubro: "Agencia de publicidad digital", trabajo: "Capacitación del equipo en posicionamiento en buscadores." },
+  { empresa: "Agencia Lámpara", rubro: "Agencia de publicidad digital", trabajo: "Capacitación del equipo en posicionamiento en buscadores." },
   { empresa: "JIDO App", rubro: "Carsharing", trabajo: "Campañas digitales de tráfico, conversión y descarga de la app." },
   { empresa: "GSTI", rubro: "Servicios de tecnología", trabajo: "Campañas de Google Ads para la venta de cursos de arquitectura empresarial." },
-  { empresa: "Zurich Santander", rubro: "Seguros", trabajo: "Imagen corporativa: retratos fotográficos de toda la compañía, con un estudio montado en sus oficinas." },
+  { empresa: "Seguros Zurich/Santander", rubro: "Seguros", trabajo: "Imagen corporativa: retratos fotográficos de toda la compañía, con un estudio montado en sus oficinas." },
   { empresa: "Duschy", rubro: "Ecommerce de artículos para el hogar", trabajo: "Edición de videos de presentación de productos." },
   { empresa: "Clínica Dental CEOS", rubro: "Salud dental", trabajo: "Imagen de marca, gráfica e identidad corporativa." },
 ];
