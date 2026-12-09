@@ -55,6 +55,9 @@ export const persona = {
   // Perfiles propios fuera de las redes de Póngale SEO. Deja vacío lo que no quieras mostrar.
   linkedin: "https://www.linkedin.com/in/rafaelvasquezgonzalez/",
   sitioPersonal: "https://rafaelvasquez.info/",
+  fotografia: "https://rafavasquezfoto.com/",
+  cinechile: "https://cinechile.cl/persona/rafael-vasquez-gonzalez/",
+  cortometraje: "https://cinechile.cl/pelicula/crecer/",
 };
 
 // Referencia corta a Rafael para usar dentro de otros schemas (author, founder).
@@ -67,7 +70,7 @@ export const personaRef = {
 
 // Todos los perfiles que identifican a Rafael (sameAs).
 export function perfilesPersona() {
-  return [persona.linkedin, persona.sitioPersonal, ...canales.map((c) => c.url)].filter(Boolean);
+  return [persona.linkedin, persona.sitioPersonal, persona.fotografia, persona.cinechile, ...canales.map((c) => c.url)].filter(Boolean);
 }
 
 export const nav = [

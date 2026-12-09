@@ -123,7 +123,10 @@ export default async function ServicioPage({ params }: PageProps<"/servicios/[sl
               </Link>
               , consultor SEO y GEO con más de 15 años en marketing digital, SEO y growth en la
               banca chilena, y docente del módulo de SEO del Diplomado de Marketing Digital de la
-              FEN, Universidad de Chile.
+              FEN, Universidad de Chile.{" "}
+              {s.slug === "produccion-de-contenidos-geo"
+                ? "Es comunicador audiovisual y licenciado en comunicación social, dirigió el cortometraje de ficción Crecer (2009) y trabaja como fotógrafo."
+                : "Es magíster en Procesamiento y Gestión de la Información de la PUC, con formación en analítica digital y experiencia de usuario."}
             </p>
           </div>
           <aside className="self-start rounded-xl border border-linea bg-blanco p-7">

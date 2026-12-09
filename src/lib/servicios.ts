@@ -204,6 +204,6 @@ export const faqs = [
   },
   {
     q: "¿Quién es Rafael Vásquez González?",
-    a: "Rafael Vásquez González es el fundador de Póngale SEO y consultor en SEO y GEO en Chile. Tiene más de 15 años en marketing digital, SEO y growth, liderando equipos de medios, growth y SEO en la banca: Santander, BCI, BICE y Scotiabank. Es docente del módulo de SEO del Diplomado de Marketing Digital de la FEN, Universidad de Chile, y ha sido speaker en SEO Day, SEO Night, CRIC Chile y el Summit Duoc 2026.",
+    a: "Rafael Vásquez González es el fundador de Póngale SEO y consultor en SEO y GEO en Chile. Tiene más de 15 años en marketing digital, SEO y growth, liderando equipos de medios, growth y SEO en la banca: Santander, BCI, BICE y Scotiabank. Es docente del módulo de SEO del Diplomado de Marketing Digital de la FEN, Universidad de Chile, y ha sido speaker en SEO Day, SEO Night, CRIC Chile y el Summit Duoc 2026. Es magíster en Procesamiento y Gestión de la Información de la PUC, licenciado en comunicación social y comunicador audiovisual, y dirigió el cortometraje de ficción Crecer (2009).",
   },
 ];

@@ -19,6 +19,18 @@ export const metadata: Metadata = {
   },
 };
 
+const formacion = [
+  { titulo: "Magíster en Procesamiento y Gestión de la Información", institucion: "Pontificia Universidad Católica de Chile" },
+  { titulo: "Licenciado en Comunicación Social", institucion: "Universidad Academia de Humanismo Cristiano" },
+  { titulo: "Comunicador Audiovisual", institucion: "Instituto Profesional ARCOS" },
+  { titulo: "Diplomado en Coaching", institucion: "Pontificia Universidad Católica de Chile" },
+  { titulo: "Diplomado en Experiencia de Usuario (UX)", institucion: "Universidad del Pacífico" },
+  { titulo: "Diplomado en Marketing Digital", institucion: "Academia Mac" },
+  { titulo: "Programa de Analítica Digital", institucion: "University of British Columbia y Digital Analytics Association" },
+  { titulo: "Certificaciones en SEO", institucion: "Moz Academy y Reforge" },
+  { titulo: "Certificación en growth marketing", institucion: "Reforge" },
+];
+
 const principios = [
   {
     titulo: "Mido antes de opinar",
@@ -56,17 +68,17 @@ export default function NosotrosPage() {
               alternateName: "Rafael Vásquez, Póngale SEO",
               jobTitle: persona.cargo,
               description:
-                "Consultor SEO y GEO en Chile, fundador de Póngale SEO, con más de 15 años en marketing digital, SEO y growth en la banca chilena. Docente del módulo de SEO del Diplomado de Marketing Digital de la FEN, Universidad de Chile.",
+                "Consultor SEO y GEO en Chile, fundador de Póngale SEO, con más de 15 años en marketing digital, SEO y growth en la banca chilena. Docente del módulo de SEO del Diplomado de Marketing Digital de la FEN, Universidad de Chile. Magíster en Procesamiento y Gestión de la Información (PUC), licenciado en comunicación social y comunicador audiovisual; director del cortometraje Crecer (2009).",
               image: persona.imagen,
               url: `${site.url}/nosotros/`,
               worksFor: { "@id": `${site.url}/#organizacion` },
               nationality: { "@type": "Country", name: "Chile" },
               homeLocation: { "@type": "Place", name: "Santiago, Chile" },
-              alumniOf: {
-                "@type": "CollegeOrUniversity",
-                name: "Pontificia Universidad Católica de Chile",
-                url: "https://www.uc.cl/",
-              },
+              alumniOf: [
+                { "@type": "CollegeOrUniversity", name: "Pontificia Universidad Católica de Chile", url: "https://www.uc.cl/" },
+                { "@type": "CollegeOrUniversity", name: "Universidad Academia de Humanismo Cristiano" },
+                { "@type": "EducationalOrganization", name: "Instituto Profesional ARCOS" },
+              ],
               affiliation: {
                 "@type": "CollegeOrUniversity",
                 name: "Facultad de Economía y Negocios, Universidad de Chile",
@@ -81,6 +93,42 @@ export default function NosotrosPage() {
                 },
                 {
                   "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "degree",
+                  name: "Licenciatura en Comunicación Social",
+                  recognizedBy: { "@type": "CollegeOrUniversity", name: "Universidad Academia de Humanismo Cristiano" },
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "degree",
+                  name: "Comunicador Audiovisual",
+                  recognizedBy: { "@type": "EducationalOrganization", name: "Instituto Profesional ARCOS" },
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "certificate",
+                  name: "Diplomado en Coaching",
+                  recognizedBy: { "@type": "CollegeOrUniversity", name: "Pontificia Universidad Católica de Chile" },
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "certificate",
+                  name: "Diplomado en Experiencia de Usuario (UX)",
+                  recognizedBy: { "@type": "CollegeOrUniversity", name: "Universidad del Pacífico" },
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "certificate",
+                  name: "Diplomado en Marketing Digital",
+                  recognizedBy: { "@type": "EducationalOrganization", name: "Academia Mac" },
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  credentialCategory: "certificate",
+                  name: "Programa de Analítica Digital",
+                  recognizedBy: [{ "@type": "CollegeOrUniversity", name: "University of British Columbia" }, { "@type": "Organization", name: "Digital Analytics Association" }],
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
                   credentialCategory: "certificate",
                   name: "Certificación en SEO",
                   recognizedBy: { "@type": "Organization", name: "Moz Academy" },
@@ -88,7 +136,7 @@ export default function NosotrosPage() {
                 {
                   "@type": "EducationalOccupationalCredential",
                   credentialCategory: "certificate",
-                  name: "Certificación en growth",
+                  name: "Certificación en growth marketing",
                   recognizedBy: { "@type": "Organization", name: "Reforge" },
                 },
               ],
@@ -99,9 +147,25 @@ export default function NosotrosPage() {
                 "AI Overviews",
                 "SEO técnico",
                 "Growth marketing",
+                "Analítica digital",
+                "Experiencia de usuario (UX)",
+                "Producción audiovisual",
+                "Fotografía",
                 "SEO para la banca",
               ],
               sameAs: perfilesPersona(),
+            },
+            {
+              "@type": "Movie",
+              "@id": `${site.url}/nosotros/#crecer`,
+              name: "Crecer",
+              dateCreated: "2009",
+              genre: "Ficción",
+              duration: "PT16M",
+              countryOfOrigin: { "@type": "Country", name: "Chile" },
+              director: { "@id": persona.id },
+              author: { "@id": persona.id },
+              sameAs: persona.cortometraje,
             },
           ],
         }}
@@ -141,10 +205,6 @@ export default function NosotrosPage() {
               Duoc 2026.
             </p>
             <p>
-              Es magíster en Procesamiento y Gestión de la Información de la PUC, con
-              certificaciones en SEO de Moz Academy y Reforge.
-            </p>
-            <p>
               Fuera de Póngale SEO publica su trayectoria, charlas y docencia en{" "}
               <a href={persona.sitioPersonal} rel="me" className="font-medium text-cobalto underline underline-offset-4">
                 rafaelvasquez.info
@@ -163,6 +223,45 @@ export default function NosotrosPage() {
               </Link>
               .
             </p>
+          </div>
+        </div>
+
+        <div className="mt-16 grid gap-12 border-t border-linea pt-12 md:grid-cols-2">
+          <div>
+            <h2 className="text-2xl font-semibold tracking-tight">Formación</h2>
+            <ul className="mt-6 max-w-[56ch] list-disc space-y-3 pl-5 leading-relaxed marker:text-gris">
+              {formacion.map((f) => (
+                <li key={f.titulo}>
+                  <span className="font-medium">{f.titulo}</span>
+                  <span className="text-gris">, {f.institucion}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h2 className="text-2xl font-semibold tracking-tight">Producción audiovisual</h2>
+            <div className="mt-6 max-w-[56ch] space-y-4 leading-relaxed">
+              <p>
+                Además del SEO, Rafael tiene formación y oficio audiovisual. Dirigió, escribió y montó el
+                cortometraje de ficción{" "}
+                <a href={persona.cortometraje} rel="noopener" target="_blank" className="font-medium text-cobalto underline underline-offset-4">
+                  <em>Crecer</em> (2009)
+                </a>
+                , registrado en{" "}
+                <a href={persona.cinechile} rel="me noopener" target="_blank" className="font-medium text-cobalto underline underline-offset-4">
+                  CineChile
+                </a>
+                .
+              </p>
+              <p>
+                Es fotógrafo de producto, retrato y eventos (
+                <a href={persona.fotografia} rel="me noopener" target="_blank" className="font-medium text-cobalto underline underline-offset-4">
+                  rafavasquezfoto.com
+                </a>
+                ) y produce el podcast y los videos de Póngale SEO con equipo propio de cámaras,
+                micrófonos e iluminación.
+              </p>
+            </div>
           </div>
         </div>
 
